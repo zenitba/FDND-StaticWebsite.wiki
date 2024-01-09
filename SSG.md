@@ -57,15 +57,23 @@ Hybride rendering biedt een elegante oplossing voor websites die zowel blogs als
 
 **Server-side Rendering (SSR) voor initieel laden:**
 
+<img width="496" alt="Schermafbeelding 2024-01-09 om 22 06 22" src="https://github.com/zenitba/FDND-StaticWebsite/assets/112856019/f91abe58-288b-41b7-9aed-d0fab5f60ebf">
+
+
 Gebruik SSR voor de initiële weergave van de website. Hierdoor kunnen bezoekers snel statische inhoud, zoals de basisstructuur van de website, de lijst met blogs en projecten, bekijken.
 Tijdens het SSR-proces kun je relevante informatie ophalen uit de hygraph-database om de initiële pagina's te vullen met content. Dit kan worden bereikt via SvelteKit's load functie in de pagina-routes.
 
 **Client-side Rendering (CSR) voor dynamische content:**
 
+<img width="498" alt="Schermafbeelding 2024-01-09 om 22 05 35" src="https://github.com/zenitba/FDND-StaticWebsite/assets/112856019/21a17d06-a734-4430-b9e1-e1fb9eea7d6a">
+
+
 Nadat de basisinhoud is geladen, kan CSR worden toegepast voor dynamische elementen, zoals interactieve filters voor projecten of geavanceerde zoekfuncties voor blogs.
 Wanneer een gebruiker specifieke blogposts of projectdetails opvraagt, kan deze informatie dynamisch worden opgehaald vanuit de hygraph-database via asynchrone verzoeken vanuit de clientzijde. Dit zorgt voor snelle laadtijden en een vlotte gebruikerservaring.
+
 
 **Bronnen**
 
 >https://cloudcannon.com/blog/what-is-a-static-site-generator/
+
 >https://www.toolfarm.com/tutorial/what-is-hybrid-rendering-burningquestion/
