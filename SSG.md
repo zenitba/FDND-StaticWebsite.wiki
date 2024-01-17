@@ -67,10 +67,21 @@ Tijdens het SSR-proces kun je relevante informatie ophalen uit de hygraph-databa
 
 <img width="498" alt="Schermafbeelding 2024-01-09 om 22 05 35" src="https://github.com/zenitba/FDND-StaticWebsite/assets/112856019/21a17d06-a734-4430-b9e1-e1fb9eea7d6a">
 
-
 Nadat de basisinhoud is geladen, kan CSR worden toegepast voor dynamische elementen, zoals interactieve filters voor projecten of geavanceerde zoekfuncties voor blogs.
 Wanneer een gebruiker specifieke blogposts of projectdetails opvraagt, kan deze informatie dynamisch worden opgehaald vanuit de hygraph-database via asynchrone verzoeken vanuit de clientzijde. Dit zorgt voor snelle laadtijden en een vlotte gebruikerservaring.
 
+### Voor en nadelen
+
+**Voor en tegen argumenten voor SSG**
+
+<img width="306" alt="Schermafbeelding 2024-01-17 om 12 59 31" src="https://github.com/zenitba/FDND-StaticWebsite/assets/112856019/43967cea-6628-4e53-988f-cbbca84f6007">
+
+### Argumentatieschema
+
+<img width="418" alt="Schermafbeelding 2024-01-17 om 13 00 17" src="https://github.com/zenitba/FDND-StaticWebsite/assets/112856019/45083ba2-8ec4-47c0-822e-6d19f9c439ba">
+
+### Keuze Spatwater
+Spatwater wil regelmatig blogs en projecten publiceren. Spatwater heeft als wens dat de website een zo klein mogelijke footprint heeft. SSG is over het algemeen beter voor een kleine voetafdruk voor het hosten van een website. Dit komt omdat SSG-websites statische bestanden heeft die veel kleiner zijn dan dynamische websites. Daarnaast vindt SPATwater SEO ook een belangrijk onderwerp, zodat de website goed vindbaar is. Met continuous deployment, hoeft Sanne niet elke keer handmatig te builden wat ze nu nog wel doet.
 
 **Bronnen**
 
